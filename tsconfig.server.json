@@ -1,0 +1,21 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "commonjs",
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "noEmit": false
+  },
+  "include": [
+    "src/server/**/*",
+    "src/core/**/*",
+    "src/services/**/*",
+    "src/shared/**/*"
+  ],
+  "exclude": [
+    "src/features/**/*",
+    "src/App.tsx",
+    "src/**/*.test.ts",
+    "src/**/*.test.tsx"
+  ]
+}
